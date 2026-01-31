@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" />
+  <title>Marc — One Pager</title>
+  <meta name="description" content="Persönlicher One-Pager über Marc." />
+  <link rel="preconnect" href="https://uniqode.ch" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip" href="#content">Zum Inhalt</a>
+
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <div class="brand" aria-label="Start">
+        <span class="mark" aria-hidden="true"></span>
+        <span class="brand-text">Marc</span>
+      </div>
+
+      <nav class="nav" aria-label="Hauptnavigation">
+        <a href="#about">Über mich</a>
+        <a href="#focus">Fokus</a>
+        <a href="#contact">Kontakt</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero" aria-label="Einleitung">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Hallo, ich bin</p>
+          <h1>Marc.</h1>
+          <p class="lede">
+            Ich mag Klarheit, gute Systeme und Ergebnisse, die sich nicht erklären müssen.
+            Willkommen auf meinem kleinen One‑Pager.
+          </p>
+
+          <div class="cta-row">
+            <a class="btn" href="#contact">Kontakt aufnehmen</a>
+            <a class="btn ghost" href="#about">Mehr erfahren</a>
+          </div>
+
+          <ul class="quickfacts" aria-label="Kurzprofil">
+            <li><span class="k">Standort</span><span class="v">Aarau / Schweiz</span></li>
+            <li><span class="k">Stil</span><span class="v">direkt · pragmatisch · freundlich</span></li>
+            <li><span class="k">Interesse</span><span class="v">Technik · Menschen · Umsetzung</span></li>
+          </ul>
+        </div>
+
+        <figure class="portrait">
+          <img
+            src="https://uniqode.ch/uploads//images/transformations/Portraits/_original/1757/Portrait-hoch-be.webp?v=1761647652"
+            alt="Portrait von Marc"
+            loading="eager"
+            decoding="async"
+          />
+          <figcaption>Marc</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="wrap">
+        <h2>Über mich</h2>
+        <div class="grid-2">
+          <p>
+            Ich bin Marc. Ich arbeite gern an Dingen, die Struktur brauchen — und bringe sie in eine Form,
+            die im Alltag funktioniert. Mir sind klare Kommunikation, Verlässlichkeit und ein sauberer
+            Abschluss wichtig.
+          </p>
+          <p>
+            Dieser One‑Pager ist bewusst schlicht gehalten: weniger Lärm, mehr Substanz.
+            Wenn du mir ein paar Stichworte gibst (Rolle, Themen, Links), passe ich die Texte
+            sofort präzise an.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="focus">
+      <div class="wrap">
+        <h2>Fokus</h2>
+        <div class="cards" role="list">
+          <article class="card" role="listitem">
+            <h3>Strategie → Umsetzung</h3>
+            <p>Ich übersetze Ziele in konkrete nächste Schritte — ohne Overhead.</p>
+          </article>
+          <article class="card" role="listitem">
+            <h3>Systeme & Prozesse</h3>
+            <p>Ein guter Prozess ist unsichtbar: er reduziert Reibung und liefert konstant Qualität.</p>
+          </article>
+          <article class="card" role="listitem">
+            <h3>Kommunikation</h3>
+            <p>Kurz, klar, respektvoll — damit Entscheidungen leicht werden.</p>
+          </article>
+        </div>
+
+        <div class="callout">
+          <p>
+            <strong>Feinschliff:</strong> Sag mir, was hier stehen soll (Beruf, Projekte, Skills, Social Links),
+            und ich personalisiere das in 2–3 Minuten.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="wrap">
+        <h2>Kontakt</h2>
+        <div class="grid-2">
+          <p>
+            Wenn du mit mir sprechen möchtest: schick mir am besten eine kurze Nachricht mit Kontext
+            (worum geht’s, bis wann, was ist wichtig).
+          </p>
+          <div class="contact-box">
+            <p class="contact-label">Kontaktwege</p>
+            <ul>
+              <li><span class="dot"></span> WhatsApp (direkt)</li>
+              <li><span class="dot"></span> E‑Mail: <span class="muted">(füge Adresse ein)</span></li>
+              <li><span class="dot"></span> LinkedIn: <span class="muted">(füge Link ein)</span></li>
+            </ul>
+            <p class="tiny muted">© <span id="year"></span> Marc</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a href="#top" class="toplink">Nach oben</a>
+      <span class="muted">Schlicht. Elegant. Fokus auf Inhalt.</span>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
